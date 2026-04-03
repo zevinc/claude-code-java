@@ -1,0 +1,66 @@
+[
+  {
+    "name" : "com.anthropic.claudecode.Main",
+    "allDeclaredConstructors" : true,
+    "allPublicConstructors" : true,
+    "allDeclaredMethods" : true,
+    "allPublicMethods" : true,
+    "fields" : [
+      { "name" : "debug" },
+      { "name" : "maxTurns" },
+      { "name" : "model" },
+      { "name" : "noColor" },
+      { "name" : "print" },
+      { "name" : "prompt" },
+      { "name" : "resume" },
+      { "name" : "sessionId" },
+      { "name" : "tui" },
+      { "name" : "verbose" }
+    ]
+  },
+  {
+    "name" : "com.anthropic.claudecode.cli.SubCommands$ConfigCommand",
+    "allDeclaredConstructors" : true,
+    "allPublicConstructors" : true,
+    "allDeclaredMethods" : true,
+    "allPublicMethods" : true,
+    "fields" : [
+      { "name" : "key" }
+    ]
+  },
+  {
+    "name" : "com.anthropic.claudecode.cli.SubCommands$DoctorCommand",
+    "allDeclaredConstructors" : true,
+    "allPublicConstructors" : true,
+    "allDeclaredMethods" : true,
+    "allPublicMethods" : true
+  },
+  {
+    "name" : "com.anthropic.claudecode.cli.SubCommands$InitCommand",
+    "allDeclaredConstructors" : true,
+    "allPublicConstructors" : true,
+    "allDeclaredMethods" : true,
+    "allPublicMethods" : true,
+    "fields" : [
+      { "name" : "force" }
+    ]
+  },
+  {
+    "name" : "java.lang.Integer",
+    "allDeclaredConstructors" : true,
+    "allPublicConstructors" : true,
+    "allDeclaredMethods" : true,
+    "allPublicMethods" : true
+  },
+  {
+    "name" : "picocli.CommandLine$AutoHelpMixin",
+    "allDeclaredConstructors" : true,
+    "allPublicConstructors" : true,
+    "allDeclaredMethods" : true,
+    "allPublicMethods" : true,
+    "fields" : [
+      { "name" : "helpRequested" },
+      { "name" : "versionRequested" }
+    ]
+  }
+]

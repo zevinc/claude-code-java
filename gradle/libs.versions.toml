@@ -1,0 +1,76 @@
+[versions]
+# Core
+rxjava = "3.1.8"
+jackson = "2.17.0"
+vavr = "0.10.4"
+lombok = "1.18.32"
+
+# HTTP / Networking
+reactor-netty = "1.1.17"
+reactor-core = "3.6.4"
+
+# CLI / Terminal
+picocli = "4.7.5"
+lanterna = "3.1.2"
+jansi = "2.4.1"
+
+# Utilities
+java-diff-utils = "4.12"
+
+# Logging
+slf4j = "2.0.12"
+logback = "1.4.14"
+
+# GraalVM
+graalvm-native = "0.9.28"
+freefair-lombok = "8.6"
+
+# Testing
+junit = "5.10.2"
+mockito = "5.11.0"
+assertj = "3.25.3"
+
+[libraries]
+# RxJava 3
+rxjava3 = { module = "io.reactivex.rxjava3:rxjava", version.ref = "rxjava" }
+
+# Jackson
+jackson-bom = { module = "com.fasterxml.jackson:jackson-bom", version.ref = "jackson" }
+jackson-databind = { module = "com.fasterxml.jackson.core:jackson-databind", version.ref = "jackson" }
+jackson-annotations = { module = "com.fasterxml.jackson.core:jackson-annotations", version.ref = "jackson" }
+jackson-datatype-jdk8 = { module = "com.fasterxml.jackson.datatype:jackson-datatype-jdk8", version.ref = "jackson" }
+jackson-datatype-jsr310 = { module = "com.fasterxml.jackson.datatype:jackson-datatype-jsr310", version.ref = "jackson" }
+jackson-module-parameter-names = { module = "com.fasterxml.jackson.module:jackson-module-parameter-names", version.ref = "jackson" }
+
+# Vavr (functional programming)
+vavr = { module = "io.vavr:vavr", version.ref = "vavr" }
+
+# Reactor Netty HTTP
+reactor-netty-http = { module = "io.projectreactor.netty:reactor-netty-http", version.ref = "reactor-netty" }
+reactor-core = { module = "io.projectreactor:reactor-core", version.ref = "reactor-core" }
+
+# CLI / Terminal
+picocli = { module = "info.picocli:picocli", version.ref = "picocli" }
+picocli-codegen = { module = "info.picocli:picocli-codegen", version.ref = "picocli" }
+lanterna = { module = "com.googlecode.lanterna:lanterna", version.ref = "lanterna" }
+jansi = { module = "org.fusesource.jansi:jansi", version.ref = "jansi" }
+
+# Utilities
+java-diff-utils = { module = "io.github.java-diff-utils:java-diff-utils", version.ref = "java-diff-utils" }
+
+# Logging
+slf4j-api = { module = "org.slf4j:slf4j-api", version.ref = "slf4j" }
+logback-classic = { module = "ch.qos.logback:logback-classic", version.ref = "logback" }
+
+# Testing
+junit-bom = { module = "org.junit:junit-bom", version.ref = "junit" }
+junit-jupiter = { module = "org.junit.jupiter:junit-jupiter", version.ref = "junit" }
+junit-jupiter-api = { module = "org.junit.jupiter:junit-jupiter-api", version.ref = "junit" }
+junit-jupiter-engine = { module = "org.junit.jupiter:junit-jupiter-engine", version.ref = "junit" }
+mockito-core = { module = "org.mockito:mockito-core", version.ref = "mockito" }
+mockito-junit-jupiter = { module = "org.mockito:mockito-junit-jupiter", version.ref = "mockito" }
+assertj-core = { module = "org.assertj:assertj-core", version.ref = "assertj" }
+
+[plugins]
+graalvm-native = { id = "org.graalvm.buildtools.native", version.ref = "graalvm-native" }
+freefair-lombok = { id = "io.freefair.lombok", version.ref = "freefair-lombok" }
